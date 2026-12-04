@@ -21,15 +21,15 @@ npx plaincrew@latest
 
 ### Build your website by chatting
 
-[![Build your website by chatting: AI agents do the work, you approve](https://img.youtube.com/vi/vX8u9S20iHU/hqdefault.jpg)](https://youtu.be/vX8u9S20iHU)
+<a href="https://youtu.be/vX8u9S20iHU"><img src="https://img.youtube.com/vi/vX8u9S20iHU/maxresdefault.jpg" alt="Build your website by chatting: AI agents do the work, you approve" width="100%"></a>
 
 ### Change your website while you watch it
 
-[![Change your website while you watch it: Direct edit in Plaincrew](https://img.youtube.com/vi/OAq-bQ4XF0Q/hqdefault.jpg)](https://youtu.be/OAq-bQ4XF0Q)
+<a href="https://youtu.be/OAq-bQ4XF0Q"><img src="https://img.youtube.com/vi/OAq-bQ4XF0Q/maxresdefault.jpg" alt="Change your website while you watch it: Direct edit in Plaincrew" width="100%"></a>
 
 ### An online store with zero code
 
-[![I built an online store with zero code](https://img.youtube.com/vi/I71CPLLlf_Y/hqdefault.jpg)](https://youtu.be/I71CPLLlf_Y)
+<a href="https://youtu.be/I71CPLLlf_Y"><img src="https://img.youtube.com/vi/I71CPLLlf_Y/maxresdefault.jpg" alt="I built an online store with zero code" width="100%"></a>
 
 ## Learn more
 
@@ -37,4 +37,4 @@ npx plaincrew@latest
 
 ---
 
-Commits signed by this account were built with Plaincrew and approved by a person before they were merged.
+Commits signed by this account were built with Plaincrew and apphey were merged.
